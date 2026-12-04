@@ -19,6 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preload" as="image" href="assets/video/hero-poster.jpg" fetchpriority="high">
 
     <style>
         /* Espaço entre os blocos de vídeos somente em telas menores */
@@ -87,7 +88,8 @@
     <section id="inicio" class="hero">
         <div class="hero-bg">
             <!-- Vídeo de Background (Wake Lock + Visual) -->
-            <video id="heroVideo" autoplay muted loop playsinline preload="auto">
+            <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.jpg">
+                <source src="assets/video/hero-bg-optimized.mp4" type="video/mp4">
                 <source src="assets/video/hero-bg.mp4" type="video/mp4">
             </video>
         </div>
@@ -117,7 +119,7 @@
                 </div>
                 <div>
                     <!-- Imagem: experiencia-1.jpg -->
-                    <img src="assets/img/gallery/experiencia-1.jpg" alt="A Experiência" style="border-radius: 2px;">
+                    <img src="assets/img/gallery/experiencia-1.jpg" alt="A Experiência" style="border-radius: 2px;" loading="lazy" width="1957" height="1957">
                 </div>
             </div>
         </div>
@@ -172,7 +174,7 @@
                 <!-- Programa 1 -->
                 <div class="midia-item" style="cursor: pointer;" onclick="openTVVideo(1)" data-video-id="Z0FNLVFJ7u8">
                     <div class="midia-thumb-wrap">
-                        <img src="assets/img/gallery/midia-1.jpg" alt="TV Programa 1" class="midia-thumb">
+                        <img src="assets/img/gallery/midia-1.jpg" alt="TV Programa 1" class="midia-thumb" loading="lazy" width="878" height="494">
                         <div class="midia-play-btn" aria-label="Assistir vídeo">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
@@ -184,7 +186,7 @@
                 <!-- Programa 2 -->
                 <div class="midia-item" style="cursor: pointer;" onclick="openTVVideo(2)" data-video-id="_DMpFkXgq84?t=21">
                     <div class="midia-thumb-wrap">
-                        <img src="assets/img/gallery/midia-2.jpg" alt="TV Programa 2" class="midia-thumb">
+                        <img src="assets/img/gallery/midia-2.jpg" alt="TV Programa 2" class="midia-thumb" loading="lazy" width="878" height="494">
                         <div class="midia-play-btn" aria-label="Assistir vídeo">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
@@ -199,7 +201,7 @@
             <!-- Programa 3 centralizado -->
                 <div class="midia-item" style="cursor: pointer;" onclick="openTVVideo(3)" data-video-id="DjsEQ21bZ-M?t=24">
                     <div class="midia-thumb-wrap">
-                        <img src="assets/img/gallery/midia-3.jpg" alt="TV Programa 3" class="midia-thumb">
+                        <img src="assets/img/gallery/midia-3.jpg" alt="TV Programa 3" class="midia-thumb" loading="lazy" width="878" height="494">
                         <div class="midia-play-btn" aria-label="Assistir vídeo">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
@@ -211,7 +213,7 @@
             <!-- Programa 4 centralizado -->
                 <div class="midia-item" style="cursor: pointer;" onclick="openTVVideo(4)" data-video-id="NOFgXG445T8?t=61">
                     <div class="midia-thumb-wrap">
-                        <img src="assets/img/gallery/midia-4.jpg" alt="TV Programa 4" class="midia-thumb">
+                        <img src="assets/img/gallery/midia-4.jpg" alt="TV Programa 4" class="midia-thumb" loading="lazy" width="878" height="494">
                         <div class="midia-play-btn" aria-label="Assistir vídeo">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M5 3L19 12L5 21V3Z" fill="currentColor"/>
@@ -233,7 +235,7 @@
             </div>
             <div style="width: 100%; overflow: hidden;">
                 <!-- Imagem: clientes-logos.jpg -->
-                <img src="assets/img/gallery/clientes-logos.jpg" alt="Marcas e Clientes" style="width: 100%; display: block; object-fit: cover;">
+                <img src="assets/img/gallery/clientes-logos.jpg" alt="Marcas e Clientes" style="width: 100%; display: block; object-fit: cover;" loading="lazy" width="1672" height="941">
             </div>
         </div>
     </section>
